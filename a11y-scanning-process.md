@@ -6,7 +6,7 @@ This page documents is the current process for a11y scans and what it should be.
 Phase 1: 
 1. Download the domain scan repo locally
 2. Switch to the `make-lambda-optional` branch.  
-3. Copy the current federal dotgov list (https://github.com/GSA/data/blob/gh-pages/dotgov-domains/current-federal.csv) in the root of the local repo for domain scan (~/Documents/GitHub/domain-scan) and rename it domains.csv.  
+3. Copy the [current federal dotgov list](https://github.com/GSA/data/blob/gh-pages/dotgov-domains/current-federal.csv) in the root of the local repo for domain scan (~/Documents/GitHub/domain-scan) and rename it domains.csv.  
 4. Empty the cache and results folders (~/Documents/GitHub/domain-scan/cache and ~/Documents/GitHub/domain-scan/results) if you've previously run this scan.  
 5. In terminal, change directory to the domain scan repo and run: `docker-compose run scan domains.csv --scan=inspect,a11y --debug`.  
   * This generates folders of cache results in /cache and `a11y.csv` and `inspect.csv` in /results. 
