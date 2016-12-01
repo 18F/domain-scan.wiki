@@ -32,9 +32,3 @@ Phase 2:
 * In step 5, some domains cause the scanning to choke and fail.  I have to manually remove the domain and restart the scan.  
 * Language Change:  "Alt Text Errors" => "Missing Image Descriptions"
 * In Step 5, the ignore list is working for `notices` and `warnings`, but not for the individual errors I'm listing.  
-
-
-
-## Real Life Workflow 
-
-...
