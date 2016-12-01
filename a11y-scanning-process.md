@@ -21,14 +21,15 @@ Phase 2:
 
 ### Urgent
 
-* In Step 6, domains from the legislative, judicial, and 'non-federal' branches aren't being removed automatically but they should be.  
-* In Step 6, the resulting `domains.json` and `agencies.json` files should *exclude* inactive and redirecting domains.  Right now, they don't.  
-* In Step 6, the resulting `domains.json` and `agencies.json` files should *include* live, non-redirecting domains that have no errors.  
+* In Step 6, domains from the legislative, judicial, and 'non-federal' branches aren't being removed automatically but they should be.    ([issue]())
+* In Step 6, the resulting `domains.json` and `agencies.json` files should *exclude* inactive and redirecting domains.  Right now, they don't.    ([issue]())
+* In Step 6, the resulting `domains.json` and `agencies.json` files should *include* live, non-redirecting domains that have no errors.    ([issue]())
+* In Step 6, the resulting `domains.json`sometimes has error numbers that are off by one.  
 
 
 ### Non-Urgent
 
-* In step 5, some domains cause an error in the scanning. The scan continues but with no error results for the domain.   
-* In step 5, some domains cause the scanning to choke and fail.  I have to manually remove the domain and restart the scan.  
-* Language Change:  "Alt Text Errors" => "Missing Image Descriptions"
-* In Step 5, the ignore list is working for `notices` and `warnings`, but not for the individual errors I'm listing.  
+* In step 5, some domains cause an error in the scanning. The scan continues but with no error results for the domain.     
+* In step 5, some domains cause the scanning to choke and fail.  I have to manually remove the domain and restart the scan.    
+* Language Change:  "Alt Text Errors" => "Missing Image Descriptions"  
+* In Step 5, the ignore list is working for `notices` and `warnings`, but not for the individual errors I'm listing.  ([issue](https://github.com/18F/domain-scan/issues/99))
