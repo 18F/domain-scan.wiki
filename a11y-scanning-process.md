@@ -21,9 +21,9 @@ Phase 2:
 
 ### Urgent
 
-* In Step 6, domains from the legislative, judicial, and 'non-federal' branches aren't being removed automatically but they should be.    ([issue]())
-* In Step 6, the resulting `domains.json` and `agencies.json` files should *exclude* inactive and redirecting domains.  Right now, they don't.    ([issue]())
-* In Step 6, the resulting `domains.json` and `agencies.json` files should *include* live, non-redirecting domains that have no errors.    ([issue]())
+* In Step 6, domains from the legislative, judicial, and 'non-federal' branches aren't being removed automatically but they should be.    ([issue](https://github.com/18F/domain-scan/issues/101))
+* In Step 6, the resulting `domains.json` and `agencies.json` files should *exclude* inactive and redirecting domains.  Right now, they don't.    ([issue](https://github.com/18F/domain-scan/issues/102))
+* In Step 6, the resulting `domains.json` and `agencies.json` files should *include* live, non-redirecting domains that have no errors.    ([issue](https://github.com/18F/domain-scan/issues/103))
 * In Step 6, the resulting `domains.json`sometimes has error numbers that are off by one.  
 
 
