@@ -49,7 +49,7 @@ Phase 1:
 4. I again empty the cache and results folders (~/Documents/GitHub/domain-scan/cache and ~/Documents/GitHub/domain-scan/results).  
 5. In terminal, I now run: `docker-compose run scan domains.csv --scan=inspect,a11y --debug`.    [Note [these](https://github.com/18F/domain-scan/blob/make-lambda-optional/scanners/a11y.py) [two](https://github.com/18F/domain-scan/blob/make-lambda-optional/scanners/inspect.py) scans]
   * This generates folders of cache results in /cache and `a11y.csv` and `inspect.csv` in /results. 
-  * Unfortunately, the [ignore list](https://github.com/18F/domain-scan/blob/master/scanners/a11y.py#L65-L101) is not working in regards to the individual errors.  Therefore, I now need to go through the a11y.csv file and manually remove errors whose scans should have been excluded.  
+  * Unfortunately, the [ignore list](https://github.com/18F/domain-scan/blob/master/scanners/a11y.py#L65-L101) is not working in regards to the individual errors ([note spreadsheet](https://docs.google.com/spreadsheets/d/1IGpMCTzUZl4uavAsfyUPLjeUt227rKkKnmNMp0bpbkM/edit#gid=0)).  Therefore, I now need to go through the a11y.csv file and manually remove errors whose scans should have been excluded.  
 
 Phase 2a (to generate the a11y.json file):  
 6a. In terminal, run: `PYTHONPATH=. python scripts/a11y/process_a11y.py --a11y results/a11y.csv --domains domains.csv`.   [Note [this script](https://github.com/18F/domain-scan/blob/make-lambda-optional/scripts/a11y/process_a11y.py)]
