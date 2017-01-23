@@ -52,7 +52,7 @@ Phase 1:
   * Unfortunately, the [ignore list](https://github.com/18F/domain-scan/blob/master/scanners/a11y.py#L65-L101) is not working in regards to the individual errors ([note spreadsheet](https://docs.google.com/spreadsheets/d/1IGpMCTzUZl4uavAsfyUPLjeUt227rKkKnmNMp0bpbkM/edit#gid=0)).  Therefore, I now need to go through the a11y.csv file and manually remove errors whose scans should have been excluded.  
 
 Phase 2a (to generate the a11y.json file):  
-6a. In terminal, run: `PYTHONPATH=. python scripts/a11y/process_a11y.py --a11y results/a11y.csv --domains domains.csv`.   [Note [this script](https://github.com/18F/domain-scan/blob/make-lambda-optional/scripts/a11y/process_a11y.py)]
+6a. In terminal, run: `PYTHONPATH=. python scripts/a11y/process_a11y.py --a11y results/a11y.csv --domains domains.csv`.   [Note [this script](https://github.com/18F/domain-scan/blob/make-lambda-optional/scripts/a11y/process_a11y.py)].  
 6b. This generates `domains.json`, `agencies.json`, and `a11y.json`.  I set aside the a11y.json file for later, but disregard the domains.json and agencies.json files since they don't factor in the problem domains, domains that failed to complete the pa11y scan but didn't choke it, and domains that don't actually have any errors.  This is because, right now, the files that are generated in this phase are just building off of the a11y.csv file and that is only composed of the individual errors results.  
 
 Phase 2b (to generate the `domains.json`, `agencies.json` files):  
