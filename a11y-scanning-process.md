@@ -57,4 +57,12 @@ Phase 2a (to generate the a11y.json file):
 
 Phase 2b (to generate the `domains.json`, `agencies.json` files):  
 
-7.  ~~So... I'm actually going to hold on spelling out all of the steps, but basically, a whole lotta manual, funky steps going in to generating accurate `domains.json` and `agencies.json` files, which I then combine with the a11y.json file from after step 6a,~~ which are then overwritten in the [pulse repo](https://github.com/18F/pulse/tree/master/static/data/tables/accessibility) via PR ([ex.](https://github.com/18F/pulse/pull/581)), merged to master, and then staging is updated with the results.  
+7a.  First - to generate a domains.json file, I need to create one with just the missing domains and no errors included.  To do that, I take the full domains list, then remove the domains that are in the domains.json generated in step 6a and 6b.  One easy method is to update a local copy of the site with the domains.json that has sites that have errors, and then use the web view of it to help me go through and generate an a11y.csv that has one spurious error for each that I can then go through and find/replace out.  
+
+7b. I still need an agencies.json with correct arithmetic, but I think that the averages would work from the first conversion since it's looking at number of sites from the domains.csv.  Therefor, I just need to include the agencies that are missing with 0 error averages, which perhaps I do by hand as well.  
+
+
+
+
+
+~~So... I'm actually going to hold on spelling out all of the steps, but basically, a whole lotta manual, funky steps going in to generating accurate `domains.json` and `agencies.json` files, which I then combine with the a11y.json file from after step 6a,~~ which are then overwritten in the [pulse repo](https://github.com/18F/pulse/tree/master/static/data/tables/accessibility) via PR ([ex.](https://github.com/18F/pulse/pull/581)), merged to master, and then staging is updated with the results.  
