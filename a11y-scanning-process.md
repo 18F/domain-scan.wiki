@@ -57,4 +57,4 @@ Phase 2a (to generate the a11y.json file):
 
 Phase 2b (to generate the `domains.json`, `agencies.json` files):  
 
-7.  So... I'm actually going to hold on spelling out all of the steps, but basically, a whole lotta manual, funky steps going in to generating accurate `domains.json` and `agencies.json` files, which I then combine with the a11y.json file from after step 6a, which are then overwritten in the [pulse repo](https://github.com/18F/pulse/tree/master/static/data/tables/accessibility) via PR ([ex.](https://github.com/18F/pulse/pull/581)), merged to master, and then staging is updated with the results.  
+7.  ~~So... I'm actually going to hold on spelling out all of the steps, but basically, a whole lotta manual, funky steps going in to generating accurate `domains.json` and `agencies.json` files, which I then combine with the a11y.json file from after step 6a,~~ which are then overwritten in the [pulse repo](https://github.com/18F/pulse/tree/master/static/data/tables/accessibility) via PR ([ex.](https://github.com/18F/pulse/pull/581)), merged to master, and then staging is updated with the results.  
