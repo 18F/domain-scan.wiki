@@ -53,7 +53,8 @@ Phase 1:
 
 Phase 2a (to generate the a11y.json file):  
 
-_[Note - I first need to delete the Branch column in the domains.csv file I'm using (which is there b/c I'm using the DAP domains file)._
+_[Note - I first need to delete the Branch column in the domains.csv file I'm using (which is there b/c I'm using the DAP domains file)._  
+
 6a. In terminal, run: `PYTHONPATH=. python scripts/a11y/process_a11y.py --a11y results/a11y.csv --domains domains.csv`.   [Note [this script](https://github.com/18F/domain-scan/blob/make-lambda-optional/scripts/a11y/process_a11y.py)].  
 6b. This generates `domains.json`, `agencies.json`, and `a11y.json`.  I set aside the a11y.json file for later, but disregard the domains.json and agencies.json files since they don't factor in the problem domains, domains that failed to complete the pa11y scan but didn't choke it, and domains that don't actually have any errors.  This is because, right now, the files that are generated in this phase are just building off of the a11y.csv file and that is only composed of the individual errors results.  
 
