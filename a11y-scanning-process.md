@@ -30,7 +30,7 @@ Phase 2:
 ### Non-Urgent
 
 * In step 5, some domains cause an error in the scanning. The scan continues but with no error results for the domain.     
-* In step 5, some domains cause the scanning to choke and fail.  I have to manually remove the domain and restart the scan.    
+* In step 5, some domains cause the scanning to choke and fail.  I have to manually remove the domain and restart the scan.    ([issue](https://github.com/18F/domain-scan/issues/110))
 * Language Change:  "Alt Text Errors" => "Missing Image Descriptions"  
 * In Step 5, the ignore list is working for `notices` and `warnings`, but not for the individual errors I'm listing.  ([issue](https://github.com/18F/domain-scan/issues/99))
 
