@@ -80,7 +80,7 @@ Phase 1:
 3. Ensure that there's a `.env` file.  
 4a. Copy the [current DAP results file](https://pulse.cio.gov/data/domains/analytics.csv) in the root of the local repo for domain scan (~/Documents/GitHub/domain-scan) and rename it domains.csv.  
 4b. Delete the `Branch` column in Column C, so that `Agency` is now in Column C.  
-4c.  I remove problem domains from the domains.csv list.  
+4c.  I remove [problem domains](https://github.com/18F/domain-scan/issues/110#issuecomment-291231629) from the domains.csv list.  
 5. I start Docker.  Then, in terminal, I change directory to the domain scan repo and run `docker-compose run scan domains.csv --scan=inspect --debug` (the inspect script from step 5).  This generates all of the inspect results so that future sessions don't have to redo them.  
 
 5. In terminal, I now run: `docker-compose run scan domains.csv --scan=inspect,a11y --debug`.    [Note [these](https://github.com/18F/domain-scan/blob/make-lambda-optional/scanners/a11y.py) [two](https://github.com/18F/domain-scan/blob/make-lambda-optional/scanners/inspect.py) scans]
